@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploaderspdate",
+        "uuid": 1185798,
+        "checksum": "5v6thu"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
